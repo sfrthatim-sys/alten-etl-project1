@@ -1,0 +1,12 @@
+
+========= RAPPORT QUALITE =========
+
+Nombre de lignes : 23000
+Nombre de colonnes : 11
+
+Valeurs manquantes : 0
+Lignes dupliquées : 0
+
+Complétude : 100.00 %
+
+==================================
